@@ -18,6 +18,14 @@ Python 3.10+ with NumPy checks the permutation identity through eight vertices a
 python3 verification/check.py
 ```
 
+## Learning a measurement for the Kraus rank test
+
+With at most ⌊√d⌋ parallel calls per experiment, O(d^(11/8)) calls suffice to distinguish complete depolarization from Kraus rank at most d at worst-case error one third. A single reused Haar isometry gives distinguishable transcripts.
+
+A purity gap separates the completely depolarizing channel from channels of Kraus rank at most d. See also [Coherent-Block-Process-Tomography](https://github.com/GoGoKo699/Coherent-Block-Process-Tomography). The covariance of a debiased block estimate lets fresh outputs be measured along a direction learned from earlier blocks.
+
+[Result and argument](science/adaptive-purity.md) · [Reproducible checks](verification/check_adaptive_purity.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
