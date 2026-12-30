@@ -1,0 +1,10 @@
+# Testing the Kraus rank of a channel
+
+Distinguishing complete depolarization from a channel with at most r Kraus operators takes order r calls. The result covers every r up to half the squared system dimension, even when the tester carries arbitrary quantum memory between calls.
+
+README.md — result and reproduction command
+science/results.md — A collective swap test
+science/analysis.md — An adaptive lower bound
+references/README.md — antecedents and boundaries
+learning/README.md — educational source, worked bridge and 30 milestones
+verification/check.py — finite checks only
