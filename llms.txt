@@ -8,3 +8,6 @@ science/analysis.md — An adaptive lower bound
 references/README.md — antecedents and boundaries
 learning/README.md — educational source, worked bridge and 30 milestones
 verification/check.py — finite checks only
+
+Learning a measurement for the Kraus rank test — science/adaptive-purity.md
+With at most ⌊√d⌋ parallel calls per experiment, O(d^(11/8)) calls suffice to distinguish complete depolarization from Kraus rank at most d at worst-case error one third. A single reused Haar isometry gives distinguishable transcripts.

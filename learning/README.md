@@ -45,3 +45,9 @@ Each row builds on the previous one. The first 12 steps connect the source to th
 | M30 | When is the cost sharp? | Combine the rank promise and causal lower bound. |
 
 [Theorem](../science/results.md) · [An adaptive lower bound](../science/analysis.md) · [Reproduction](../README.md)
+
+## Learning a measurement for the Kraus rank test
+
+Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§2.2, 7.1 and 7.2 alongside the existing milestones. Pass the two-copy swap through an isometry to compute mean output purity for a random pure input. Why must the same channel be used throughout the trial?
+
+[Work through the argument](../science/adaptive-purity.md).
