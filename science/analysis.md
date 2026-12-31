@@ -71,3 +71,7 @@ D(p\|q)\le-\mathrm{Tr}(T\log L)
 Split the log using the commuting products, then each family separately. Use $`\log(1+x)\le x`$ on input factors and $`-\log(1+y)\le-y+y^2`$ for $`|y|\le1/2`$ on joint factors. The linear terms cancel by causality. For $`1\le t\le r/10`$, Pinsker bounds total variation below one third, while the required verdicts differ by at least one third. At least one call is necessary for smaller r as well.
 
 [Main theorem](results.md) · [Sources](../references/README.md) · [Overview](../README.md)
+
+## When the channel changes between experiments
+
+With known intervals of constant channel, the number of within-interval query pairs determines detectability up to constants. A stream of single uses is untestable, even with unlimited coherent memory. See the [derivation and assumptions](changing-channels.md).
