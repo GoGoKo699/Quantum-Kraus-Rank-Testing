@@ -11,3 +11,8 @@ verification/check.py — finite checks only
 
 Learning a measurement for the Kraus rank test — science/adaptive-purity.md
 With at most ⌊√d⌋ parallel calls per experiment, O(d^(11/8)) calls suffice to distinguish complete depolarization from Kraus rank at most d at worst-case error one third. A single reused Haar isometry gives distinguishable transcripts.
+
+## When the channel changes between experiments
+
+- [Argument and assumptions](science/changing-channels.md) — With known intervals of constant channel, the number of within-interval query pairs determines detectability up to constants. A stream of single uses is untestable, even with unlimited coherent memory.
+- [Finite example](verification/check_changing_channels.py) — Checks the direct witness variance, not the adaptive causal entropy bound numerically. A persistent channel across intervals would invalidate the factored prior.

@@ -51,3 +51,9 @@ Each row builds on the previous one. The first 12 steps connect the source to th
 Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§2.2, 7.1 and 7.2 alongside the existing milestones. Pass the two-copy swap through an isometry to compute mean output purity for a random pure input. Why must the same channel be used throughout the trial?
 
 [Work through the argument](../science/adaptive-purity.md).
+
+## When the channel changes between experiments
+
+Compare four single calls to two pairs of calls. Which off-diagonal terms in the squared swap sum disappear when the channel can change? Explain why carrying memory alone cannot restore them.
+
+[Starting result](../science/analysis.md) · [Solution](../science/changing-channels.md) · [Finite example](../verification/check_changing_channels.py)

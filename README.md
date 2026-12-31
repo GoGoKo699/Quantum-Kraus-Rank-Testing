@@ -26,6 +26,12 @@ A purity gap separates the completely depolarizing channel from channels of Krau
 
 [Result and argument](science/adaptive-purity.md) · [Reproducible checks](verification/check_adaptive_purity.py)
 
+## When the channel changes between experiments
+
+With known intervals of constant channel, the number of within-interval query pairs determines detectability up to constants. A stream of single uses is untestable, even with unlimited coherent memory.
+
+[Proof and scope](science/changing-channels.md) · [Reproduce the calculation](verification/README.md#changing-channels)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
